@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Dia dos Namorados 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Página de Abertura -->
+    <section id="opening-page" class="opening-page">
+        <div class="opening-content">
+            <h1 class="opening-title">💕 Feliz Dia dos Namorados 💕</h1>
+            <p class="opening-subtitle">Tenho algo especial para você...</p>
+            <button id="open-button" class="open-button">Clique Aqui</button>
+            <div class="hearts-animation">
+                <div class="heart"></div>
+                <div class="heart"></div>
+                <div class="heart"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página Principal -->
+    <section id="main-page" class="main-page hidden">
+        <!-- Cabeçalho com Mensagem -->
+        <div class="header-message">
+            <h2 class="message-title">Você É Especial Para Mim</h2>
+            <p class="message-text">Não há palavras suficientes para descrever o quanto você significa para mim.</p>
+        </div>
+
+        <!-- Seção de Fotos -->
+        <div class="photos-section">
+            <h3 class="section-title">Nossos Momentos Especiais ✨</h3>
+            <div class="photos-grid">
+                <div class="photo-container">
+                    <img src="imagens/1.jpeg" alt="Foto 1 - Nossos Momentos" class="photo-item">
+                    <span class="photo-label">Você e Eu</span>
+                </div>
+                <div class="photo-container">
+                    <img src="imagens/2.jpeg" alt="Foto 2 - Nossos Momentos" class="photo-item">
+                    <span class="photo-label">Nossos Risos</span>
+                </div>
+                <div class="photo-container">
+                    <img src="imagens/3.jpeg" alt="Foto 3 - Nossos Momentos" class="photo-item">
+                    <span class="photo-label">Bons Tempos</span>
+                </div>
+                <div class="photo-container">
+                    <img src="imagens/4.jpeg" alt="Foto 4 - Nossos Momentos" class="photo-item">
+                    <span class="photo-label">Nossa Jornada</span>
+                </div>
+                <div class="photo-container">
+                    <img src="imagens/5.jpeg" alt="Foto 5 - Nossos Momentos" class="photo-item">
+                    <span class="photo-label">Para Sempre</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Seção de Música -->
+        <div class="music-section">
+            <h3 class="section-title">Uma Música Que Nos Representa</h3>
+            <div class="music-player">
+                <audio id="music-player" controls>
+                    <source src="imagens/musica.mp3" type="audio/mpeg">
+                    Seu navegador não suporta o elemento de áudio.
+                </audio>
+            </div>
+        </div>
+
+        <!-- Declaração de Amor -->
+        <div class="declaration-section">
+            <h3 class="section-title">Do Fundo do Meu Coração ❤️</h3>
+            <div class="declaration-box">
+                <p class="declaration-text">
+                    Meu amor,
+                </p>
+                <p class="declaration-text">
+                    Desde o dia em que você entrou na minha vida, tudo ficou mais bonito, mais brilhante e cheio de cor. Cada sorriso
+                    seu me faz acreditar na magia do amor verdadeiro. Cada momento ao seu lado é um presente que eu não mereceria,
+                    mas que guardo com todo o meu coração. Agora que somos casados, esse sentimento ganhou ainda mais profundidade:
+                    construir nossa vida juntos, partilhar rotinas, sonhos e desafios, fez o amor se transformar em lar.
+                </p>
+                <p class="declaration-text">
+                    Você não é apenas meu amor, você é minha melhor amiga, minha companheira, minha inspiração. Você me faz querer
+                    ser uma pessoa melhor a cada dia. Seus olhos me fazem sentir seguro, seu toque me acalma, e sua risada é a melhor
+                    música que meus ouvidos podem ouvir. Como casal e agora como marido e mulher, temos aprendido a cuidar um do outro
+                    com paciência, lealdade e muito carinho.
+                </p>
+                <p class="declaration-text">
+                    Prometo estar ao seu lado em cada momento da vida: nas alegrias e nas dificuldades, nos sonhos e nas realidades.
+                    Prometo amar você cada dia mais intensamente, com toda a força do meu coração, honrando o compromisso que assumimos
+                    no dia em que dissemos "sim". Quero continuar sendo seu apoio, seu parceiro de aventuras e o refúgio seguro em que
+                    sempre podemos confiar.
+                </p>
+                <p class="declaration-text">
+                    Você é minha razão de sorrir, minha esperança de amanhã e o amor de minha vida. Aos nossos momentos simples e às
+                    grandes celebrações, celebro cada passo da nossa jornada que agora percorremos juntos como marido e mulher.
+                </p>
+                <p class="declaration-text declaration-closing">
+                    Feliz Dia dos Namorados à mulher que tornou meus sonhos realidade.
+                </p>
+                <p class="declaration-text declaration-closing">
+                    Com todo o meu amor,<br>
+                    <strong>Felipe</strong> 💕
+                </p>
+            </div>
+        </div>
+
+        <!-- Botão de Volta -->
+        <button id="back-button" class="back-button">← Voltar</button>
+
+        <!-- Confetes animados -->
+        <div id="confetti-container"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
